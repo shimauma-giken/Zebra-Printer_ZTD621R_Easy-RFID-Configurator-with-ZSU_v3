@@ -113,7 +113,7 @@ _color: white
 ## 4. サプライの装填（ラベル）
 <hr>
 
-![bg right:40% 80%](https://docs.zebra.com/content/dam/techpubs/media/printers/industrial/ZD621-421/g-options_tear_side_view.svg/jcr:content/renditions/original)
+![bg right:40% 80%](./images/media-handling-01.png)
 
 下記点に注意しながら、リボンを装填する。
 - ラベルは外巻きを推奨
